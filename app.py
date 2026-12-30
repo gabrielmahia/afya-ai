@@ -294,8 +294,8 @@ End with a shopping list for the week."""
 - Your chosen hospital maternity ward
 - Your CHV (Community Health Volunteer)
 - A neighbour who can help
-- Ambulance / emergency line: **0800 723 253** (Kenya ambulance)
-- NHIF helpline: **0800 720 601**
+- Ambulance / emergency: **999** or **112**, or Kenya Red Cross **1199** (free)
+- SHA helpline (SHA replaced NHIF): **147** or **0800 720 601**
 """)
         with col2:
             st.markdown("""
